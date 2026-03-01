@@ -1,0 +1,6 @@
+
+balance:28/02/2026:
+
+Create User model (or use default)
+* Create Register API
+* Test Register API in Postman
